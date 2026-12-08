@@ -78,7 +78,7 @@ nessuna-data: Le date dei prossimi open day saranno pubblicate qui.
 # scriverlo a mano.
 sabato | 21 novembre | 10.00-11.00 esaurito | 11.00-12.00 esaurito
 venerdì | 27 novembre | 17.30-18.30 | 18.30-19.30 | Venerdì 27 novembre ore 17:30 | Venerdì 27 novembre ore 18:30
-sabato | 12 dicembre | 10.00-11.00 | 11.00-12.00 | Sabato 12 dicembre ore 10 | Sabato 12 dicembre ore 11
+sabato | 12 dicembre | 10.00-11.00 esaurito | 11.00-12.00 esaurito | Sabato 12 dicembre ore 10 | Sabato 12 dicembre ore 11
 mercoledì | 16 dicembre | 17.30-18.30 | 18.30-19.30 | Mercoledì 16 dicembre ore 17:30 | Mercoledì 16 dicembre ore 18:30
 venerdì | 15 gennaio | 17.30-18.30 | 18.30-19.30 | Venerdì 15 gennaio ore 17:30 | Venerdì 15 gennaio ore 18:30
 
